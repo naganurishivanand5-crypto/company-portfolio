@@ -1,0 +1,326 @@
+/* ADMIN LAYOUT */
+
+
+.admin-container{
+display:flex;
+height:100vh;
+background:#f4f6f9;
+}
+
+
+
+/* SIDEBAR */
+
+.admin-sidebar{
+width:250px;
+background:#111827;
+color:white;
+padding:20px;
+position:fixed;
+height:100%;
+left:0;
+top:0;
+}
+
+
+
+.admin-sidebar .logo{
+color:white;
+margin-bottom:30px;
+font-size:22px;
+}
+
+
+
+.admin-sidebar ul{
+list-style:none;
+padding:0;
+}
+
+
+
+.admin-sidebar ul li{
+margin:15px 0;
+}
+
+
+
+.admin-sidebar ul li a{
+color:#cbd5e1;
+text-decoration:none;
+display:block;
+padding:8px 10px;
+border-radius:8px;
+}
+
+
+
+.admin-sidebar ul li a:hover{
+background:#1f2937;
+color:white;
+}
+
+
+
+/* MAIN AREA */
+
+.admin-main{
+margin-left:250px;
+width:100%;
+display:flex;
+flex-direction:column;
+}
+
+
+
+/* TOPBAR */
+
+.admin-topbar{
+background:white;
+padding:15px 20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+}
+
+
+
+/* CONTENT */
+
+.admin-content{
+padding:25px;
+}
+
+
+
+/* CARDS */
+
+.admin-card{
+padding:20px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 10px 20px rgba(0,0,0,0.08);
+border:none;
+transition:0.3s;
+}
+
+
+
+.admin-card:hover{
+transform:translateY(-5px);
+}
+/* LEADS TABLE UI */
+
+.table{
+background:white;
+border-radius:12px;
+overflow:hidden;
+box-shadow:0 10px 20px rgba(0,0,0,0.05);
+}
+
+.table th{
+background:#111827;
+color:white;
+}
+
+.table td{
+vertical-align:middle;
+}
+
+.form-select{
+border-radius:8px;
+padding:5px;
+}
+.card{
+border-radius:12px;
+}
+
+.card input,
+.card textarea{
+margin-bottom:10px;
+}
+
+/* PROJECT ADMIN */
+
+
+.project-admin-card{
+
+overflow:hidden;
+
+border:none;
+
+border-radius:15px;
+
+box-shadow:
+0 10px 25px rgba(0,0,0,.08);
+
+}
+
+
+
+.project-admin-card img{
+
+height:180px;
+
+width:100%;
+
+object-fit:cover;
+
+}
+
+
+
+.project-admin-card:hover{
+
+transform:translateY(-5px);
+
+transition:.3s;
+
+}
+/* TEAM ADMIN */
+
+
+.team-admin-card{
+
+border:none;
+
+border-radius:15px;
+
+overflow:hidden;
+
+box-shadow:
+0 10px 25px rgba(0,0,0,.08);
+
+}
+
+
+
+.team-admin-card img{
+
+height:250px;
+
+width:100%;
+
+object-fit:cover;
+
+}
+
+
+
+.team-admin-card:hover{
+
+transform:translateY(-5px);
+
+transition:.3s;
+
+}
+/* COMPANY PROFILE */
+
+
+.admin-content .card{
+
+background:white;
+
+border-radius:15px;
+
+box-shadow:
+0 10px 25px rgba(0,0,0,.08);
+
+}
+
+
+
+.admin-content label{
+
+font-weight:600;
+
+margin-bottom:5px;
+
+}
+/* USER MANAGEMENT */
+
+
+.badge{
+
+padding:8px 12px;
+
+border-radius:20px;
+
+font-size:12px;
+
+}
+/* DASHBOARD */
+
+
+.dashboard-card{
+
+background:white;
+
+padding:25px;
+
+border-radius:15px;
+
+display:flex;
+
+align-items:center;
+
+gap:20px;
+
+box-shadow:
+0 10px 25px rgba(0,0,0,.08);
+
+transition:.3s;
+
+}
+
+
+.dashboard-card:hover{
+
+transform:translateY(-5px);
+
+}
+
+
+
+.dashboard-card .icon{
+
+font-size:35px;
+
+}
+
+
+
+.dashboard-card h6{
+
+color:#777;
+
+margin:0;
+
+}
+
+
+
+.dashboard-card h2{
+
+font-weight:700;
+
+margin:5px 0;
+
+}
+
+
+
+
+.dashboard-box{
+
+padding:25px;
+
+border:none;
+
+border-radius:15px;
+
+box-shadow:
+0 10px 25px rgba(0,0,0,.08);
+
+}
